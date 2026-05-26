@@ -7,13 +7,13 @@
 1. 对话版
 复制下面这段话给大模型（如 DeepSeek、ChatGPT、豆包等）输入框，然后上传妆容照片或视频。
 ```md
-请学习这个文件，为我提供一份妆容指南/手册。
+请学习https://github.com/zhenjianchi/makeup/blob/main/skills/makeup/SKILL.md这个文件，为我提供一份妆容指南/手册。
 ```
 
 2. 技能版
 第一次使用先安装技能，已安装过跳过这一步
 ```
-npx skills add /makeup
+npx skills add zhenjianchi/makeup
 ```
 
 然后上传妆容照片或视频，大模型输入框“帮我分析，提供一份妆容指南/手册。“
